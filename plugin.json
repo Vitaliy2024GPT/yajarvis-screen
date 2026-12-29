@@ -1,0 +1,49 @@
+{
+  "id": "jarvis-screen",
+  "name": "Экран Джарвиса",
+  "version": "0.4.11",
+  "description": "Экран на планшете или в любом браузере дома: обложка и песня, живой образ и слова во время разговора, часы, когда тихо. Страницу отдаёт сама колонка.",
+  "kind": "rust",
+  "arch": "arm64",
+  "api": 2,
+  "main": "screen",
+  "min_core": "0.11.8",
+  "category": "media",
+  "icon": "icon.svg",
+  "permissions": [
+    "events",
+    "plugins",
+    "tools",
+    "commands"
+  ],
+  "provides": [
+    "tools",
+    "commands"
+  ],
+  "settings": [
+    {
+      "key": "token",
+      "label": "Токен моста этой колонки",
+      "type": "password",
+      "hint": "Нужен только для текста разговора. Создаётся в панели колонки: Умный дом, Настройки, Мост. Новый токен отменяет прежний, поэтому вставьте его и в другие плагины, где он указан."
+    },
+    {
+      "key": "port",
+      "label": "Порт страницы",
+      "type": "number",
+      "default": 8099,
+      "hint": "Меняйте, только если порт занят."
+    }
+  ],
+  "actions": [
+    {
+      "id": "address",
+      "label": "Адрес для планшета и проверка"
+    }
+  ],
+  "author": "Vitaliy2024GPT",
+  "homepage": "https://github.com/Vitaliy2024GPT/yajarvis-screen",
+  "types": [
+    "other"
+  ]
+}

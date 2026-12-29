@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.jarvis.screen" android:versionCode="3" android:versionName="0.1.2">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="33" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Колонка отдаёт страницы без шифрования, поэтому http разрешён. -->
+    <application android:label="Экран Джарвиса" android:icon="@drawable/icon" android:theme="@style/Full" android:usesCleartextTraffic="true" android:allowBackup="false" android:hardwareAccelerated="true">
+        <activity android:name=".Main" android:exported="true" android:launchMode="singleTask" android:resizeableActivity="true" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

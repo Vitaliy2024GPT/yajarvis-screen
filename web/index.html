@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Джарвис</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a0d12">
+<link rel="stylesheet" href="screen.css">
+</head>
+<body data-scene="quiet">
+<div id="backdrop"><canvas width="96" height="96"></canvas><canvas width="96" height="96"></canvas></div>
+
+<main id="quiet" class="scene">
+  <time id="clock"></time>
+  <p id="date"></p>
+</main>
+
+<main id="music" class="scene">
+  <div class="cover"><img id="cover" alt=""><span></span></div>
+  <section>
+    <header><p id="artist"></p><time id="corner"></time><h1 id="title"></h1></header>
+    <div id="bar"><i></i></div>
+    <div id="times"><span></span><b id="sound"></b><span></span></div>
+    <nav>
+      <button data-do="prev" aria-label="Предыдущая"><svg viewBox="0 0 24 24"><path d="M6 5v14M20 5.500v13L9.500 12z"/></svg></button>
+      <button data-do="toggle" aria-label="Пауза"><svg viewBox="0 0 24 24" class="pause"><path d="M8 5v14M16 5v14"/></svg><svg viewBox="0 0 24 24" class="play"><path d="M8 4.800v14.400L19.500 12z"/></svg></button>
+      <button data-do="next" aria-label="Следующая"><svg viewBox="0 0 24 24"><path d="M18 5v14M4 5.500v13L14.500 12z"/></svg></button>
+      <label id="volume"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.500 4.500 0 0 1 0 6"/></svg><input type="range" min="0" max="100" aria-label="Громкость"><output></output></label>
+    </nav>
+    <footer><div id="next"><h2>Дальше</h2><ol></ol></div><p id="from" hidden><span><b></b><small></small></span><svg viewBox="0 0 48 48" aria-hidden="true"><path/></svg></p></footer>
+  </section>
+</main>
+
+<main id="talk" class="scene">
+  <div id="face"></div>
+  <section><p id="user"></p><div id="answer"><p></p></div><p id="hint"></p></section>
+  <div id="strip">
+    <img alt=""><p><b></b><span></span></p><i></i>
+    <button data-do="toggle" aria-label="Пауза"><svg viewBox="0 0 24 24" class="pause"><path d="M8 5v14M16 5v14"/></svg><svg viewBox="0 0 24 24" class="play"><path d="M8 4.800v14.400L19.500 12z"/></svg></button>
+  </div>
+</main>
+
+<main id="video" hidden>
+  <button data-video="tap" hidden>Коснитесь, чтобы начать</button>
+  <button data-video="close" aria-label="Закрыть ролик"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p id="say"><i></i><span></span></p>
+</main>
+
+<main id="picker" hidden>
+  <header><h2></h2><p></p><button data-picker="close" aria-label="Закрыть список"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <ol></ol>
+</main>
+
+<main id="card" hidden>
+  <div></div>
+  <p><i></i><span></span></p>
+</main>
+
+<button id="full" aria-label="Во весь экран"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+<button id="open" hidden>Открыть дашборд</button>
+<video id="lamp" muted loop playsinline></video>
+<p id="lost">Нет связи с колонкой</p>
+<script type="module" src="live.js"></script>
+</body>
+</html>
